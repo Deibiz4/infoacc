@@ -1,7 +1,7 @@
 {
-    "last_updated": "2026-12-02 03:36:08",
+    "last_updated": "2026-12-03 08:17:23",
     "global": {
-        "total_signals": 242,
+        "total_signals": 244,
         "closed_trades": 111,
         "wins": 22,
         "losses": 89,
@@ -15,22 +15,22 @@
     },
     "by_market": {
         "Stocks": {
-            "total": 141,
+            "total": 142,
             "wins": 14,
             "losses": 58,
-            "pending": 7,
+            "pending": 8,
             "active": 12,
             "expired": 50,
             "win_rate": 19.4,
             "total_r": -18.82
         },
         "Crypto": {
-            "total": 45,
+            "total": 46,
             "wins": 2,
             "losses": 5,
             "pending": 10,
             "active": 0,
-            "expired": 28,
+            "expired": 29,
             "win_rate": 28.6,
             "total_r": 1.2
         },
@@ -47,7 +47,7 @@
     },
     "by_mode": {
         "baseline": {
-            "signals": 130,
+            "signals": 132,
             "closed": 75,
             "wins": 17,
             "losses": 58,
@@ -55,8 +55,8 @@
             "total_r": -15.39,
             "expectancy_r": -0.205,
             "profit_factor": 0.73,
-            "expired": 40,
-            "fill_rate": 63.8
+            "expired": 41,
+            "fill_rate": 62.9
         },
         "stop_hold": {
             "signals": 112,
@@ -741,6 +741,36 @@
     ],
     "recent_signals": [
         {
+            "id": "20261203_PLTR",
+            "date": "2026-12-03",
+            "ticker": "PLTR",
+            "entry_price": 183.84,
+            "status": "PENDING",
+            "notes": "Healthy pullback to 50-SMA support in 200-SMA uptrend. Risk-Reward 1:2.5.",
+            "type": "LONG",
+            "context": "TREND_PULLBACK",
+            "stop_loss": 170.75,
+            "target_price": 216.56,
+            "mode": "baseline",
+            "market": "Stocks",
+            "rr_ratio": 2.5
+        },
+        {
+            "id": "20261203_LINK-USD",
+            "date": "2026-12-03",
+            "ticker": "LINK",
+            "entry_price": 8.568,
+            "status": "PENDING",
+            "notes": "Bearish momentum breakdown below 50-SMA. Risk-Reward 1:2.6.",
+            "type": "SHORT",
+            "context": "BREAKDOWN_SHORT",
+            "stop_loss": 9.3288,
+            "target_price": 6.59,
+            "mode": "baseline",
+            "market": "Crypto",
+            "rr_ratio": 2.6
+        },
+        {
             "id": "20261202_XRP-USD_SH",
             "date": "2026-12-02",
             "ticker": "XRP",
@@ -1045,7 +1075,7 @@
             "date": "2026-11-16",
             "ticker": "NEAR",
             "entry_price": 3.165,
-            "status": "PENDING",
+            "status": "EXPIRED",
             "notes": "Crypto bullish dip rebound. RSI (29.4) turning up. Risk-Reward 1:2.5 (ATR: $0.2905).",
             "type": "LONG",
             "context": "VALUE_OVERSOLD",
@@ -1159,36 +1189,6 @@
             "mode": "stop_hold",
             "market": "Forex",
             "rr_ratio": 3.5
-        },
-        {
-            "id": "20261109_JPM",
-            "date": "2026-11-09",
-            "ticker": "JPM",
-            "entry_price": 341.62,
-            "status": "HIT_STOP",
-            "notes": "Healthy pullback to 50-SMA support in 200-SMA uptrend. Risk-Reward 1:2.5.",
-            "type": "LONG",
-            "context": "TREND_PULLBACK",
-            "stop_loss": 330.52,
-            "target_price": 369.37,
-            "mode": "baseline",
-            "market": "Stocks",
-            "rr_ratio": 2.5
-        },
-        {
-            "id": "20261109_BTC-USD",
-            "date": "2026-11-09",
-            "ticker": "BTC",
-            "entry_price": 74901.4922,
-            "status": "HIT_STOP",
-            "notes": "Crypto bullish dip rebound. RSI (35.7) turning up. Risk-Reward 1:2.5 (ATR: $2335).",
-            "type": "LONG",
-            "context": "VALUE_OVERSOLD",
-            "stop_loss": 70699.349,
-            "target_price": 85406.8502,
-            "mode": "baseline",
-            "market": "Crypto",
-            "rr_ratio": 2.5
         }
     ]
 }

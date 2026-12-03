@@ -534,7 +534,7 @@
         "date": "2026-11-16",
         "ticker": "NEAR",
         "entry_price": 3.165,
-        "status": "PENDING",
+        "status": "EXPIRED",
         "notes": "Crypto bullish dip rebound. RSI (29.4) turning up. Risk-Reward 1:2.5 (ATR: $0.2905).",
         "type": "LONG",
         "context": "VALUE_OVERSOLD",
@@ -580,5 +580,18 @@
         "stop_loss": 10.3944,
         "target_price": 6.879,
         "mode": "stop_hold"
+    },
+    {
+        "id": "20261203_LINK-USD",
+        "date": "2026-12-03",
+        "ticker": "LINK",
+        "entry_price": 8.568,
+        "status": "PENDING",
+        "notes": "Bearish momentum breakdown below 50-SMA. Risk-Reward 1:2.6.",
+        "type": "SHORT",
+        "context": "BREAKDOWN_SHORT",
+        "stop_loss": 9.3288,
+        "target_price": 6.59,
+        "mode": "baseline"
     }
 ]
