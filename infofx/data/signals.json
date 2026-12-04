@@ -687,7 +687,7 @@
         "date": "2026-11-06",
         "ticker": "NZDUSD",
         "entry_price": 0.56083,
-        "status": "ACTIVE",
+        "status": "HIT_TARGET",
         "notes": "Pullback entry at the baseline stop (0.56083), original target held. Paired with 20261106_NZDUSD.",
         "type": "SHORT",
         "context": "BREAKDOWN_SHORT",
