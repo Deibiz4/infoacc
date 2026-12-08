@@ -1,28 +1,28 @@
 {
-    "last_updated": "2026-12-07 20:14:30",
+    "last_updated": "2026-12-08 19:05:38",
     "global": {
-        "total_signals": 245,
-        "closed_trades": 113,
-        "wins": 23,
+        "total_signals": 246,
+        "closed_trades": 114,
+        "wins": 24,
         "losses": 90,
-        "win_rate": 20.4,
-        "total_r": -26.12,
-        "profit_factor": 0.71,
-        "gross_profit_r": 63.88,
+        "win_rate": 21.1,
+        "total_r": -23.46,
+        "profit_factor": 0.74,
+        "gross_profit_r": 66.54,
         "gross_loss_r": 90.0,
-        "expectancy_r": -0.231,
+        "expectancy_r": -0.206,
         "invalid_signals": 0
     },
     "by_market": {
         "Stocks": {
-            "total": 143,
-            "wins": 14,
+            "total": 144,
+            "wins": 15,
             "losses": 59,
-            "pending": 6,
-            "active": 14,
-            "expired": 50,
-            "win_rate": 19.2,
-            "total_r": -19.82
+            "pending": 5,
+            "active": 13,
+            "expired": 52,
+            "win_rate": 20.3,
+            "total_r": -17.16
         },
         "Crypto": {
             "total": 46,
@@ -47,16 +47,16 @@
     },
     "by_mode": {
         "baseline": {
-            "signals": 133,
-            "closed": 76,
-            "wins": 17,
+            "signals": 134,
+            "closed": 77,
+            "wins": 18,
             "losses": 59,
-            "win_rate": 22.4,
-            "total_r": -16.39,
-            "expectancy_r": -0.216,
-            "profit_factor": 0.72,
+            "win_rate": 23.4,
+            "total_r": -13.73,
+            "expectancy_r": -0.178,
+            "profit_factor": 0.77,
             "expired": 42,
-            "fill_rate": 64.7
+            "fill_rate": 64.2
         },
         "stop_hold": {
             "signals": 112,
@@ -67,7 +67,7 @@
             "total_r": -9.73,
             "expectancy_r": -0.263,
             "profit_factor": 0.69,
-            "expired": 58,
+            "expired": 60,
             "fill_rate": 40.2
         }
     },
@@ -386,372 +386,393 @@
         },
         {
             "date": "2026-09-09",
+            "ticker": "UBER",
+            "market": "Stocks",
+            "cumulative_r": -9.64
+        },
+        {
+            "date": "2026-09-09",
             "ticker": "INTC",
             "market": "Stocks",
-            "cumulative_r": -8.64
+            "cumulative_r": -5.98
         },
         {
             "date": "2026-09-10",
             "ticker": "EURGBP",
             "market": "Forex",
-            "cumulative_r": -9.64
+            "cumulative_r": -6.98
         },
         {
             "date": "2026-09-11",
             "ticker": "JPM",
             "market": "Stocks",
-            "cumulative_r": -10.64
+            "cumulative_r": -7.98
         },
         {
             "date": "2026-09-14",
             "ticker": "AMZN",
             "market": "Stocks",
-            "cumulative_r": -11.64
+            "cumulative_r": -8.98
         },
         {
             "date": "2026-09-16",
             "ticker": "JPM",
             "market": "Stocks",
-            "cumulative_r": -12.64
+            "cumulative_r": -9.98
         },
         {
             "date": "2026-09-16",
             "ticker": "LLY",
             "market": "Stocks",
-            "cumulative_r": -10.14
+            "cumulative_r": -7.48
         },
         {
             "date": "2026-09-16",
             "ticker": "EURUSD",
             "market": "Forex",
-            "cumulative_r": -11.14
+            "cumulative_r": -8.48
         },
         {
             "date": "2026-09-16",
             "ticker": "GBPUSD",
             "market": "Forex",
-            "cumulative_r": -12.14
+            "cumulative_r": -9.48
         },
         {
             "date": "2026-09-18",
             "ticker": "EURGBP",
             "market": "Forex",
-            "cumulative_r": -13.14
+            "cumulative_r": -10.48
         },
         {
             "date": "2026-09-22",
             "ticker": "PG",
             "market": "Stocks",
-            "cumulative_r": -10.64
+            "cumulative_r": -7.98
         },
         {
             "date": "2026-09-22",
             "ticker": "MA",
             "market": "Stocks",
-            "cumulative_r": -11.64
+            "cumulative_r": -8.98
         },
         {
             "date": "2026-09-22",
             "ticker": "AMZN",
             "market": "Stocks",
-            "cumulative_r": -12.64
+            "cumulative_r": -9.98
         },
         {
             "date": "2026-09-24",
             "ticker": "USDJPY",
             "market": "Forex",
-            "cumulative_r": -13.64
+            "cumulative_r": -10.98
         },
         {
             "date": "2026-09-28",
             "ticker": "V",
             "market": "Stocks",
-            "cumulative_r": -14.64
+            "cumulative_r": -11.98
         },
         {
             "date": "2026-09-28",
             "ticker": "KO",
             "market": "Stocks",
-            "cumulative_r": -15.64
+            "cumulative_r": -12.98
         },
         {
             "date": "2026-09-28",
             "ticker": "V",
             "market": "Stocks",
-            "cumulative_r": -12.14
+            "cumulative_r": -9.48
         },
         {
             "date": "2026-09-28",
             "ticker": "KO",
             "market": "Stocks",
-            "cumulative_r": -8.63
+            "cumulative_r": -5.97
         },
         {
             "date": "2026-09-28",
             "ticker": "SLB",
             "market": "Stocks",
-            "cumulative_r": -9.63
+            "cumulative_r": -6.97
         },
         {
             "date": "2026-09-28",
             "ticker": "AUDUSD",
             "market": "Forex",
-            "cumulative_r": -10.63
+            "cumulative_r": -7.97
         },
         {
             "date": "2026-09-28",
             "ticker": "AUDUSD",
             "market": "Forex",
-            "cumulative_r": -11.63
+            "cumulative_r": -8.97
         },
         {
             "date": "2026-10-01",
             "ticker": "USDJPY",
             "market": "Forex",
-            "cumulative_r": -12.63
+            "cumulative_r": -9.97
         },
         {
             "date": "2026-10-02",
             "ticker": "CAT",
             "market": "Stocks",
-            "cumulative_r": -13.63
+            "cumulative_r": -10.97
         },
         {
             "date": "2026-10-07",
             "ticker": "V",
             "market": "Stocks",
-            "cumulative_r": -11.13
+            "cumulative_r": -8.47
         },
         {
             "date": "2026-10-07",
             "ticker": "JNJ",
             "market": "Stocks",
-            "cumulative_r": -12.13
+            "cumulative_r": -9.47
         },
         {
             "date": "2026-10-07",
             "ticker": "JNJ",
             "market": "Stocks",
-            "cumulative_r": -8.63
+            "cumulative_r": -5.97
         },
         {
             "date": "2026-10-08",
             "ticker": "PFE",
             "market": "Stocks",
-            "cumulative_r": -6.12
+            "cumulative_r": -3.46
         },
         {
             "date": "2026-10-09",
             "ticker": "GBPJPY",
             "market": "Forex",
-            "cumulative_r": -7.12
+            "cumulative_r": -4.46
         },
         {
             "date": "2026-10-13",
             "ticker": "NVDA",
             "market": "Stocks",
-            "cumulative_r": -8.12
+            "cumulative_r": -5.46
         },
         {
             "date": "2026-10-13",
             "ticker": "INTC",
             "market": "Stocks",
-            "cumulative_r": -9.12
+            "cumulative_r": -6.46
         },
         {
             "date": "2026-10-13",
             "ticker": "NVDA",
             "market": "Stocks",
-            "cumulative_r": -10.12
+            "cumulative_r": -7.46
         },
         {
             "date": "2026-10-13",
             "ticker": "INTC",
             "market": "Stocks",
-            "cumulative_r": -11.12
+            "cumulative_r": -8.46
         },
         {
             "date": "2026-10-14",
             "ticker": "DE",
             "market": "Stocks",
-            "cumulative_r": -12.12
+            "cumulative_r": -9.46
         },
         {
             "date": "2026-10-14",
             "ticker": "COST",
             "market": "Stocks",
-            "cumulative_r": -13.12
+            "cumulative_r": -10.46
         },
         {
             "date": "2026-10-15",
             "ticker": "GOOGL",
             "market": "Stocks",
-            "cumulative_r": -14.12
+            "cumulative_r": -11.46
         },
         {
             "date": "2026-10-16",
             "ticker": "INTC",
             "market": "Stocks",
-            "cumulative_r": -15.12
+            "cumulative_r": -12.46
         },
         {
             "date": "2026-10-16",
             "ticker": "MU",
             "market": "Stocks",
-            "cumulative_r": -16.12
+            "cumulative_r": -13.46
         },
         {
             "date": "2026-10-16",
             "ticker": "MU",
             "market": "Stocks",
-            "cumulative_r": -17.12
+            "cumulative_r": -14.46
         },
         {
             "date": "2026-10-19",
             "ticker": "TXN",
             "market": "Stocks",
-            "cumulative_r": -14.62
+            "cumulative_r": -11.96
         },
         {
             "date": "2026-10-19",
             "ticker": "LINK",
             "market": "Crypto",
-            "cumulative_r": -15.62
+            "cumulative_r": -12.96
         },
         {
             "date": "2026-10-19",
             "ticker": "LINK",
             "market": "Crypto",
-            "cumulative_r": -16.62
+            "cumulative_r": -13.96
         },
         {
             "date": "2026-10-23",
             "ticker": "EURUSD",
             "market": "Forex",
-            "cumulative_r": -14.12
+            "cumulative_r": -11.46
         },
         {
             "date": "2026-10-23",
             "ticker": "EURJPY",
             "market": "Forex",
-            "cumulative_r": -15.12
+            "cumulative_r": -12.46
         },
         {
             "date": "2026-10-26",
             "ticker": "USDCAD",
             "market": "Forex",
-            "cumulative_r": -12.62
+            "cumulative_r": -9.96
         },
         {
             "date": "2026-10-27",
             "ticker": "PEP",
             "market": "Stocks",
-            "cumulative_r": -13.62
+            "cumulative_r": -10.96
         },
         {
             "date": "2026-10-28",
             "ticker": "SMCI",
             "market": "Stocks",
-            "cumulative_r": -14.62
+            "cumulative_r": -11.96
         },
         {
             "date": "2026-11-02",
             "ticker": "NVDA",
             "market": "Stocks",
-            "cumulative_r": -15.62
+            "cumulative_r": -12.96
         },
         {
             "date": "2026-11-02",
             "ticker": "PLTR",
             "market": "Stocks",
-            "cumulative_r": -16.62
+            "cumulative_r": -13.96
         },
         {
             "date": "2026-11-02",
             "ticker": "ETH",
             "market": "Crypto",
-            "cumulative_r": -17.62
+            "cumulative_r": -14.96
         },
         {
             "date": "2026-11-02",
             "ticker": "ETH",
             "market": "Crypto",
-            "cumulative_r": -18.62
+            "cumulative_r": -15.96
         },
         {
             "date": "2026-11-03",
             "ticker": "PEP",
             "market": "Stocks",
-            "cumulative_r": -19.62
+            "cumulative_r": -16.96
         },
         {
             "date": "2026-11-03",
             "ticker": "MCD",
             "market": "Stocks",
-            "cumulative_r": -20.62
+            "cumulative_r": -17.96
         },
         {
             "date": "2026-11-04",
             "ticker": "DE",
             "market": "Stocks",
-            "cumulative_r": -21.62
+            "cumulative_r": -18.96
         },
         {
             "date": "2026-11-06",
             "ticker": "TXN",
             "market": "Stocks",
-            "cumulative_r": -22.62
+            "cumulative_r": -19.96
         },
         {
             "date": "2026-11-06",
             "ticker": "NZDUSD",
             "market": "Forex",
-            "cumulative_r": -23.62
+            "cumulative_r": -20.96
         },
         {
             "date": "2026-11-06",
             "ticker": "NZDUSD",
             "market": "Forex",
-            "cumulative_r": -20.12
+            "cumulative_r": -17.46
         },
         {
             "date": "2026-11-09",
             "ticker": "JPM",
             "market": "Stocks",
-            "cumulative_r": -21.12
+            "cumulative_r": -18.46
         },
         {
             "date": "2026-11-09",
             "ticker": "BTC",
             "market": "Crypto",
-            "cumulative_r": -22.12
+            "cumulative_r": -19.46
         },
         {
             "date": "2026-11-12",
             "ticker": "RIOT",
             "market": "Stocks",
-            "cumulative_r": -23.12
+            "cumulative_r": -20.46
         },
         {
             "date": "2026-11-17",
             "ticker": "AMZN",
             "market": "Stocks",
-            "cumulative_r": -24.12
+            "cumulative_r": -21.46
         },
         {
             "date": "2026-11-19",
             "ticker": "PLTR",
             "market": "Stocks",
-            "cumulative_r": -25.12
+            "cumulative_r": -22.46
         },
         {
             "date": "2026-11-25",
             "ticker": "MSFT",
             "market": "Stocks",
-            "cumulative_r": -26.12
+            "cumulative_r": -23.46
         }
     ],
     "recent_signals": [
+        {
+            "id": "20261208_AMZN",
+            "date": "2026-12-08",
+            "ticker": "AMZN",
+            "entry_price": 259.76,
+            "status": "PENDING",
+            "notes": "Healthy pullback to 50-SMA support in 200-SMA uptrend. Risk-Reward 1:2.5.",
+            "type": "LONG",
+            "context": "TREND_PULLBACK",
+            "stop_loss": 244.22,
+            "target_price": 298.62,
+            "mode": "baseline",
+            "market": "Stocks",
+            "rr_ratio": 2.5
+        },
         {
             "id": "20261207_TSLA",
             "date": "2026-12-07",
@@ -997,7 +1018,7 @@
             "date": "2026-11-20",
             "ticker": "XOM",
             "entry_price": 154.5,
-            "status": "PENDING",
+            "status": "EXPIRED",
             "notes": "Pullback entry at the baseline stop (154.50), original target held. Risk-Reward 1:3.5. Paired with 20261120_XOM.",
             "type": "LONG",
             "context": "VALUE_OVERSOLD",
@@ -1012,7 +1033,7 @@
             "date": "2026-11-20",
             "ticker": "CVX",
             "entry_price": 201.67,
-            "status": "PENDING",
+            "status": "EXPIRED",
             "notes": "Pullback entry at the baseline stop (201.67), original target held. Risk-Reward 1:3.5. Paired with 20261120_CVX.",
             "type": "LONG",
             "context": "VALUE_OVERSOLD",
@@ -1185,21 +1206,6 @@
             "target_price": 4.7292,
             "mode": "stop_hold",
             "market": "Crypto",
-            "rr_ratio": 3.5
-        },
-        {
-            "id": "20261111_GBPUSD_SH",
-            "date": "2026-11-11",
-            "ticker": "GBPUSD",
-            "entry_price": 1.33995,
-            "status": "EXPIRED",
-            "notes": "Pullback entry at the baseline stop (1.33995), original target held. Paired with 20261111_GBPUSD.",
-            "type": "SHORT",
-            "context": "BREAKDOWN_SHORT",
-            "stop_loss": 1.35262,
-            "target_price": 1.2956,
-            "mode": "stop_hold",
-            "market": "Forex",
             "rr_ratio": 3.5
         }
     ]
