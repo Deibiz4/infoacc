@@ -720,5 +720,31 @@
         "stop_loss": 1.35262,
         "target_price": 1.2956,
         "mode": "stop_hold"
+    },
+    {
+        "id": "20261209_GBPJPY",
+        "date": "2026-12-09",
+        "ticker": "GBPJPY",
+        "entry_price": 210.248,
+        "status": "PENDING",
+        "notes": "Forex trend continuation above 50-SMA. Risk-Reward 1:2.5.",
+        "type": "LONG",
+        "context": "TREND_CONTINUATION",
+        "stop_loss": 208.2986,
+        "target_price": 215.1215,
+        "mode": "baseline"
+    },
+    {
+        "id": "20261209_GBPJPY_SH",
+        "date": "2026-12-09",
+        "ticker": "GBPJPY",
+        "entry_price": 208.2986,
+        "status": "PENDING",
+        "notes": "Pullback entry at the baseline stop (208.29860), original target held. Paired with 20261209_GBPJPY.",
+        "type": "LONG",
+        "context": "TREND_CONTINUATION",
+        "stop_loss": 206.3492,
+        "target_price": 215.1215,
+        "mode": "stop_hold"
     }
 ]
