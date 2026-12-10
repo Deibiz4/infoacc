@@ -1,28 +1,28 @@
 {
-    "last_updated": "2026-12-09 21:44:26",
+    "last_updated": "2026-12-10 23:33:46",
     "global": {
-        "total_signals": 251,
-        "closed_trades": 114,
+        "total_signals": 255,
+        "closed_trades": 115,
         "wins": 24,
-        "losses": 90,
-        "win_rate": 21.1,
-        "total_r": -23.46,
-        "profit_factor": 0.74,
+        "losses": 91,
+        "win_rate": 20.9,
+        "total_r": -24.46,
+        "profit_factor": 0.73,
         "gross_profit_r": 66.54,
-        "gross_loss_r": 90.0,
-        "expectancy_r": -0.206,
+        "gross_loss_r": 91.0,
+        "expectancy_r": -0.213,
         "invalid_signals": 0
     },
     "by_market": {
         "Stocks": {
             "total": 146,
             "wins": 15,
-            "losses": 59,
-            "pending": 4,
+            "losses": 60,
+            "pending": 3,
             "active": 14,
             "expired": 54,
-            "win_rate": 20.3,
-            "total_r": -17.16
+            "win_rate": 20.0,
+            "total_r": -18.16
         },
         "Crypto": {
             "total": 47,
@@ -35,11 +35,11 @@
             "total_r": 1.2
         },
         "Forex": {
-            "total": 58,
+            "total": 62,
             "wins": 7,
             "losses": 26,
-            "pending": 2,
-            "active": 3,
+            "pending": 5,
+            "active": 4,
             "expired": 20,
             "win_rate": 21.2,
             "total_r": -7.5
@@ -47,19 +47,19 @@
     },
     "by_mode": {
         "baseline": {
-            "signals": 136,
-            "closed": 77,
+            "signals": 138,
+            "closed": 78,
             "wins": 18,
-            "losses": 59,
-            "win_rate": 23.4,
-            "total_r": -13.73,
-            "expectancy_r": -0.178,
-            "profit_factor": 0.77,
+            "losses": 60,
+            "win_rate": 23.1,
+            "total_r": -14.73,
+            "expectancy_r": -0.189,
+            "profit_factor": 0.75,
             "expired": 42,
-            "fill_rate": 64.0
+            "fill_rate": 63.0
         },
         "stop_hold": {
-            "signals": 115,
+            "signals": 117,
             "closed": 37,
             "wins": 6,
             "losses": 31,
@@ -68,7 +68,7 @@
             "expectancy_r": -0.263,
             "profit_factor": 0.69,
             "expired": 62,
-            "fill_rate": 39.1
+            "fill_rate": 40.2
         }
     },
     "equity_curve": [
@@ -632,50 +632,50 @@
         },
         {
             "date": "2026-10-23",
+            "ticker": "JNJ",
+            "market": "Stocks",
+            "cumulative_r": -14.96
+        },
+        {
+            "date": "2026-10-23",
             "ticker": "EURUSD",
             "market": "Forex",
-            "cumulative_r": -11.46
+            "cumulative_r": -12.46
         },
         {
             "date": "2026-10-23",
             "ticker": "EURJPY",
             "market": "Forex",
-            "cumulative_r": -12.46
+            "cumulative_r": -13.46
         },
         {
             "date": "2026-10-26",
             "ticker": "USDCAD",
             "market": "Forex",
-            "cumulative_r": -9.96
+            "cumulative_r": -10.96
         },
         {
             "date": "2026-10-27",
             "ticker": "PEP",
             "market": "Stocks",
-            "cumulative_r": -10.96
+            "cumulative_r": -11.96
         },
         {
             "date": "2026-10-28",
             "ticker": "SMCI",
             "market": "Stocks",
-            "cumulative_r": -11.96
+            "cumulative_r": -12.96
         },
         {
             "date": "2026-11-02",
             "ticker": "NVDA",
             "market": "Stocks",
-            "cumulative_r": -12.96
+            "cumulative_r": -13.96
         },
         {
             "date": "2026-11-02",
             "ticker": "PLTR",
             "market": "Stocks",
-            "cumulative_r": -13.96
-        },
-        {
-            "date": "2026-11-02",
-            "ticker": "ETH",
-            "market": "Crypto",
             "cumulative_r": -14.96
         },
         {
@@ -685,85 +685,151 @@
             "cumulative_r": -15.96
         },
         {
+            "date": "2026-11-02",
+            "ticker": "ETH",
+            "market": "Crypto",
+            "cumulative_r": -16.96
+        },
+        {
             "date": "2026-11-03",
             "ticker": "PEP",
             "market": "Stocks",
-            "cumulative_r": -16.96
+            "cumulative_r": -17.96
         },
         {
             "date": "2026-11-03",
             "ticker": "MCD",
             "market": "Stocks",
-            "cumulative_r": -17.96
+            "cumulative_r": -18.96
         },
         {
             "date": "2026-11-04",
             "ticker": "DE",
             "market": "Stocks",
-            "cumulative_r": -18.96
+            "cumulative_r": -19.96
         },
         {
             "date": "2026-11-06",
             "ticker": "TXN",
             "market": "Stocks",
-            "cumulative_r": -19.96
-        },
-        {
-            "date": "2026-11-06",
-            "ticker": "NZDUSD",
-            "market": "Forex",
             "cumulative_r": -20.96
         },
         {
             "date": "2026-11-06",
             "ticker": "NZDUSD",
             "market": "Forex",
-            "cumulative_r": -17.46
+            "cumulative_r": -21.96
+        },
+        {
+            "date": "2026-11-06",
+            "ticker": "NZDUSD",
+            "market": "Forex",
+            "cumulative_r": -18.46
         },
         {
             "date": "2026-11-09",
             "ticker": "JPM",
             "market": "Stocks",
-            "cumulative_r": -18.46
+            "cumulative_r": -19.46
         },
         {
             "date": "2026-11-09",
             "ticker": "BTC",
             "market": "Crypto",
-            "cumulative_r": -19.46
+            "cumulative_r": -20.46
         },
         {
             "date": "2026-11-12",
             "ticker": "RIOT",
             "market": "Stocks",
-            "cumulative_r": -20.46
+            "cumulative_r": -21.46
         },
         {
             "date": "2026-11-17",
             "ticker": "AMZN",
             "market": "Stocks",
-            "cumulative_r": -21.46
+            "cumulative_r": -22.46
         },
         {
             "date": "2026-11-19",
             "ticker": "PLTR",
             "market": "Stocks",
-            "cumulative_r": -22.46
+            "cumulative_r": -23.46
         },
         {
             "date": "2026-11-25",
             "ticker": "MSFT",
             "market": "Stocks",
-            "cumulative_r": -23.46
+            "cumulative_r": -24.46
         }
     ],
     "recent_signals": [
+        {
+            "id": "20261210_USDCAD",
+            "date": "2026-12-10",
+            "ticker": "USDCAD",
+            "entry_price": 1.4404,
+            "status": "PENDING",
+            "notes": "Forex trend continuation above 50-SMA. Risk-Reward 1:2.5.",
+            "type": "LONG",
+            "context": "TREND_CONTINUATION",
+            "stop_loss": 1.42942,
+            "target_price": 1.46786,
+            "mode": "baseline",
+            "market": "Forex",
+            "rr_ratio": 2.5
+        },
+        {
+            "id": "20261210_EURGBP",
+            "date": "2026-12-10",
+            "ticker": "EURGBP",
+            "entry_price": 0.8337,
+            "status": "PENDING",
+            "notes": "Forex breakdown below 50-SMA. Risk-Reward 1:2.5.",
+            "type": "SHORT",
+            "context": "BREAKDOWN_SHORT",
+            "stop_loss": 0.83735,
+            "target_price": 0.82459,
+            "mode": "baseline",
+            "market": "Forex",
+            "rr_ratio": 2.5
+        },
+        {
+            "id": "20261210_USDCAD_SH",
+            "date": "2026-12-10",
+            "ticker": "USDCAD",
+            "entry_price": 1.42942,
+            "status": "PENDING",
+            "notes": "Pullback entry at the baseline stop (1.42942), original target held. Paired with 20261210_USDCAD.",
+            "type": "LONG",
+            "context": "TREND_CONTINUATION",
+            "stop_loss": 1.41844,
+            "target_price": 1.46786,
+            "mode": "stop_hold",
+            "market": "Forex",
+            "rr_ratio": 3.5
+        },
+        {
+            "id": "20261210_EURGBP_SH",
+            "date": "2026-12-10",
+            "ticker": "EURGBP",
+            "entry_price": 0.83735,
+            "status": "PENDING",
+            "notes": "Pullback entry at the baseline stop (0.83735), original target held. Paired with 20261210_EURGBP.",
+            "type": "SHORT",
+            "context": "BREAKDOWN_SHORT",
+            "stop_loss": 0.841,
+            "target_price": 0.82459,
+            "mode": "stop_hold",
+            "market": "Forex",
+            "rr_ratio": 3.5
+        },
         {
             "id": "20261209_JNJ_SH",
             "date": "2026-12-09",
             "ticker": "JNJ",
             "entry_price": 258.3,
-            "status": "PENDING",
+            "status": "ACTIVE",
             "notes": "Pullback entry at the baseline stop (258.30), original target held. Risk-Reward 1:3.5. Paired with 20261209_JNJ.",
             "type": "LONG",
             "context": "TREND_PULLBACK",
@@ -823,7 +889,7 @@
             "date": "2026-12-09",
             "ticker": "GBPJPY",
             "entry_price": 208.2986,
-            "status": "PENDING",
+            "status": "ACTIVE",
             "notes": "Pullback entry at the baseline stop (208.29860), original target held. Paired with 20261209_GBPJPY.",
             "type": "LONG",
             "context": "TREND_CONTINUATION",
@@ -1146,66 +1212,6 @@
             "target_price": 644.54,
             "mode": "baseline",
             "market": "Stocks",
-            "rr_ratio": 2.5
-        },
-        {
-            "id": "20261119_PLTR_SH",
-            "date": "2026-11-19",
-            "ticker": "PLTR",
-            "entry_price": 146.09,
-            "status": "ACTIVE",
-            "notes": "Pullback entry at the baseline stop (146.09), original target held. Risk-Reward 1:3.5. Paired with 20261119_PLTR.",
-            "type": "LONG",
-            "context": "VALUE_OVERSOLD",
-            "stop_loss": 131.93,
-            "target_price": 195.66,
-            "mode": "stop_hold",
-            "market": "Stocks",
-            "rr_ratio": 3.5
-        },
-        {
-            "id": "20261117_AMZN",
-            "date": "2026-11-17",
-            "ticker": "AMZN",
-            "entry_price": 255.55,
-            "status": "HIT_STOP",
-            "notes": "Healthy pullback to 50-SMA support in 200-SMA uptrend. Risk-Reward 1:2.5.",
-            "type": "LONG",
-            "context": "TREND_PULLBACK",
-            "stop_loss": 239.85,
-            "target_price": 294.79,
-            "mode": "baseline",
-            "market": "Stocks",
-            "rr_ratio": 2.5
-        },
-        {
-            "id": "20261117_AMZN_SH",
-            "date": "2026-11-17",
-            "ticker": "AMZN",
-            "entry_price": 239.85,
-            "status": "ACTIVE",
-            "notes": "Pullback entry at the baseline stop (239.85), original target held. Risk-Reward 1:3.5. Paired with 20261117_AMZN.",
-            "type": "LONG",
-            "context": "TREND_PULLBACK",
-            "stop_loss": 224.15,
-            "target_price": 294.79,
-            "mode": "stop_hold",
-            "market": "Stocks",
-            "rr_ratio": 3.5
-        },
-        {
-            "id": "20261116_NEAR-USD",
-            "date": "2026-11-16",
-            "ticker": "NEAR",
-            "entry_price": 3.165,
-            "status": "EXPIRED",
-            "notes": "Crypto bullish dip rebound. RSI (29.4) turning up. Risk-Reward 1:2.5 (ATR: $0.2905).",
-            "type": "LONG",
-            "context": "VALUE_OVERSOLD",
-            "stop_loss": 2.6422,
-            "target_price": 4.4721,
-            "mode": "baseline",
-            "market": "Crypto",
             "rr_ratio": 2.5
         }
     ]
