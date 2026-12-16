@@ -2,19 +2,19 @@
 December 16, 2026
 
 ## 1. Contexto Macro & Sentiment
-El Índice Dólar (DXY) en 105.96 marca la pauta. Un DXY fuerte presiona a pares como EURUSD y GBPUSD a la baja.
+El Índice Dólar (DXY) en 106.58 marca la pauta. Un DXY fuerte presiona a pares como EURUSD y GBPUSD a la baja.
 
 **VIX (Volatilidad)**
-25.40
-+3.21% respecto ayer
+24.39
+-3.98% respecto ayer
 
 **Bonos 10Y (TNX)**
-4.84%
--0.41% Yield
+4.89%
++1.07% Yield
 
 **DXY (Dólar)**
-105.96
-+0.04% Fuerza USD
+106.58
++0.82% Fuerza USD
 
 ## 2. Value Plays: Reversiones y Soportes
 Selección de pares en zonas de agotamiento (RSI) con potencial de giro.

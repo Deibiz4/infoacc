@@ -147,9 +147,9 @@
         <h1>Daily Market Intelligence Report</h1>
         <p style="text-align: center; color: var(--text-secondary); margin-top: -1.5rem; margin-bottom: 1rem;">December 16, 2026</p>
         <div style="display:flex; justify-content:center; gap:1rem; margin-bottom:3rem; flex-wrap:wrap;">
-            <span style="background:#10b98122; color:#10b981; border:1px solid #10b98144; padding:6px 18px; border-radius:20px; font-weight:700; font-size:0.85rem;">&#9650; 8 LONG</span>
+            <span style="background:#10b98122; color:#10b981; border:1px solid #10b98144; padding:6px 18px; border-radius:20px; font-weight:700; font-size:0.85rem;">&#9650; 11 LONG</span>
             <span style="background:#ef444422; color:#ef4444; border:1px solid #ef444444; padding:6px 18px; border-radius:20px; font-weight:700; font-size:0.85rem;">&#9660; 2 SHORT</span>
-            <span style="background:rgba(255,255,255,0.05); color:var(--text-secondary); border:1px solid rgba(255,255,255,0.1); padding:6px 18px; border-radius:20px; font-size:0.85rem;">VIX 25.40 &bull; HIGH</span>
+            <span style="background:rgba(255,255,255,0.05); color:var(--text-secondary); border:1px solid rgba(255,255,255,0.1); padding:6px 18px; border-radius:20px; font-size:0.85rem;">VIX 24.39 &bull; HIGH</span>
             <span style="background:#f9731622; color:#f97316; border:1px solid #f9731644; padding:6px 18px; border-radius:20px; font-weight:700; font-size:0.85rem;">Sentiment: Fear (30/100)</span>
         </div>
     </header>
@@ -160,18 +160,18 @@
         <div class="details-grid">
             <div class="card">
                 <h3>VIX Index (Volatility)</h3>
-                <span class="metric-value" style="color: var(--danger)">25.40</span>
-                <span class="metric-context">+3.21% vs yesterday</span>
+                <span class="metric-value" style="color: var(--danger)">24.39</span>
+                <span class="metric-context">-3.98% vs yesterday</span>
             </div>
             <div class="card">
                 <h3>10Y Treasury Yield (TNX)</h3>
-                <span class="metric-value">4.84%</span>
-                <span class="metric-context">-0.41% Yield</span>
+                <span class="metric-value">4.89%</span>
+                <span class="metric-context">+1.07% Yield</span>
             </div>
             <div class="card">
                 <h3>US Dollar Index (DXY)</h3>
-                <span class="metric-value">105.96</span>
-                <span class="metric-context">+0.04% USD Strength</span>
+                <span class="metric-value">106.58</span>
+                <span class="metric-context">+0.82% USD Strength</span>
             </div>
         </div>
 
@@ -342,56 +342,6 @@
                     line.createPriceLine({ price: 183.84, color: '#3b82f6', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Solid, title: 'ENTRY' });
                     line.createPriceLine({ price: 216.56, color: '#10b981', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Dashed, title: 'TARGET (TP)' });
                     line.createPriceLine({ price: 170.75, color: '#ef4444', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Dashed, title: 'STOP (SL)' });
-                }
-            });
-            </script>
-    
-            <div class="card plan-card" style="border-left: 4px solid var(--success);">
-                <div class="plan-header">
-                    <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-                        <h3 style="margin:0;">PFE</h3>
-                        <span style="background: var(--success); color: white; font-size:0.75rem; font-weight:700; padding:3px 10px; border-radius:20px; letter-spacing:0.05em;">&#9650; LONG</span>
-                        <span style="background:rgba(255,255,255,0.08); color:var(--text-secondary); font-size:0.7rem; font-weight:600; padding:2px 8px; border-radius:12px;">Value Oversold</span>
-                    </div>
-                    <span class="plan-price">$27.50</span>
-                </div>
-                <p class="metric-context">Bullish trend value rebound above 200-SMA. RSI Oversold (26.5) turning up. Risk-Reward 1:2.5 (ATR: $0.68).</p>
-                
-                <!-- TradingView Lightweight Chart Container -->
-                <div id="tv_chart_PFE" style="width: 100%; height: 160px; margin: 1rem 0; border-radius: 8px; overflow: hidden; background: #0f172a; border: 1px solid rgba(255,255,255,0.05);"></div>
-
-                <div class="trade-levels">
-                    <div class="entry">
-                        <span class="level-label">Entry</span>
-                        <span class="level-value">$27.50</span>
-                    </div>
-                    <div class="stop">
-                        <span class="level-label">Stop Loss</span>
-                        <span class="level-value">$26.48</span>
-                    </div>
-                    <div class="target">
-                        <span class="level-label">Target</span>
-                        <span class="level-value">$30.07</span>
-                    </div>
-                </div>
-                <div style="margin-top: 1rem; text-align: right;">
-                    <span class="risk-reward" style="background: var(--success)20; color: var(--success); border: 1px solid var(--success)40;">R:R 1:2.5</span>
-                </div>
-            </div>
-            <script>
-            document.addEventListener("DOMContentLoaded", function() {
-                const el = document.getElementById("tv_chart_PFE");
-                if (el && typeof LightweightCharts !== 'undefined') {
-                    const chart = LightweightCharts.createChart(el, {
-                        layout: { backgroundColor: '#0f172a', textColor: '#94a3b8' },
-                        grid: { vertLines: { color: 'rgba(255, 255, 255, 0.03)' }, horzLines: { color: 'rgba(255, 255, 255, 0.03)' } },
-                        timeScale: { visible: false },
-                        rightPriceScale: { borderVisible: false }
-                    });
-                    const line = chart.addLineSeries({ color: '#10b981', lineWidth: 2 });
-                    line.createPriceLine({ price: 27.5, color: '#3b82f6', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Solid, title: 'ENTRY' });
-                    line.createPriceLine({ price: 30.07, color: '#10b981', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Dashed, title: 'TARGET (TP)' });
-                    line.createPriceLine({ price: 26.48, color: '#ef4444', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Dashed, title: 'STOP (SL)' });
                 }
             });
             </script>
@@ -596,6 +546,206 @@
             });
             </script>
     
+            <div class="card plan-card" style="border-left: 4px solid var(--success);">
+                <div class="plan-header">
+                    <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+                        <h3 style="margin:0;">COST</h3>
+                        <span style="background: var(--success); color: white; font-size:0.75rem; font-weight:700; padding:3px 10px; border-radius:20px; letter-spacing:0.05em;">&#9650; LONG</span>
+                        <span style="background:rgba(255,255,255,0.08); color:var(--text-secondary); font-size:0.7rem; font-weight:600; padding:2px 8px; border-radius:12px;">Value Oversold</span>
+                    </div>
+                    <span class="plan-price">$989.56</span>
+                </div>
+                <p class="metric-context">Pullback entry at the baseline stop (989.56), original target held. Risk-Reward 1:3.5. Paired with 20261216_COST.</p>
+                
+                <!-- TradingView Lightweight Chart Container -->
+                <div id="tv_chart_COST" style="width: 100%; height: 160px; margin: 1rem 0; border-radius: 8px; overflow: hidden; background: #0f172a; border: 1px solid rgba(255,255,255,0.05);"></div>
+
+                <div class="trade-levels">
+                    <div class="entry">
+                        <span class="level-label">Entry</span>
+                        <span class="level-value">$989.56</span>
+                    </div>
+                    <div class="stop">
+                        <span class="level-label">Stop Loss</span>
+                        <span class="level-value">$960.49</span>
+                    </div>
+                    <div class="target">
+                        <span class="level-label">Target</span>
+                        <span class="level-value">$1091.31</span>
+                    </div>
+                </div>
+                <div style="margin-top: 1rem; text-align: right;">
+                    <span class="risk-reward" style="background: var(--success)20; color: var(--success); border: 1px solid var(--success)40;">R:R 1:3.5</span>
+                </div>
+            </div>
+            <script>
+            document.addEventListener("DOMContentLoaded", function() {
+                const el = document.getElementById("tv_chart_COST");
+                if (el && typeof LightweightCharts !== 'undefined') {
+                    const chart = LightweightCharts.createChart(el, {
+                        layout: { backgroundColor: '#0f172a', textColor: '#94a3b8' },
+                        grid: { vertLines: { color: 'rgba(255, 255, 255, 0.03)' }, horzLines: { color: 'rgba(255, 255, 255, 0.03)' } },
+                        timeScale: { visible: false },
+                        rightPriceScale: { borderVisible: false }
+                    });
+                    const line = chart.addLineSeries({ color: '#10b981', lineWidth: 2 });
+                    line.createPriceLine({ price: 989.56, color: '#3b82f6', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Solid, title: 'ENTRY' });
+                    line.createPriceLine({ price: 1091.31, color: '#10b981', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Dashed, title: 'TARGET (TP)' });
+                    line.createPriceLine({ price: 960.49, color: '#ef4444', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Dashed, title: 'STOP (SL)' });
+                }
+            });
+            </script>
+    
+            <div class="card plan-card" style="border-left: 4px solid var(--success);">
+                <div class="plan-header">
+                    <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+                        <h3 style="margin:0;">KO</h3>
+                        <span style="background: var(--success); color: white; font-size:0.75rem; font-weight:700; padding:3px 10px; border-radius:20px; letter-spacing:0.05em;">&#9650; LONG</span>
+                        <span style="background:rgba(255,255,255,0.08); color:var(--text-secondary); font-size:0.7rem; font-weight:600; padding:2px 8px; border-radius:12px;">Value Oversold</span>
+                    </div>
+                    <span class="plan-price">$91.01</span>
+                </div>
+                <p class="metric-context">Pullback entry at the baseline stop (91.01), original target held. Risk-Reward 1:3.5. Paired with 20261216_KO.</p>
+                
+                <!-- TradingView Lightweight Chart Container -->
+                <div id="tv_chart_KO" style="width: 100%; height: 160px; margin: 1rem 0; border-radius: 8px; overflow: hidden; background: #0f172a; border: 1px solid rgba(255,255,255,0.05);"></div>
+
+                <div class="trade-levels">
+                    <div class="entry">
+                        <span class="level-label">Entry</span>
+                        <span class="level-value">$91.01</span>
+                    </div>
+                    <div class="stop">
+                        <span class="level-label">Stop Loss</span>
+                        <span class="level-value">$88.69</span>
+                    </div>
+                    <div class="target">
+                        <span class="level-label">Target</span>
+                        <span class="level-value">$99.13</span>
+                    </div>
+                </div>
+                <div style="margin-top: 1rem; text-align: right;">
+                    <span class="risk-reward" style="background: var(--success)20; color: var(--success); border: 1px solid var(--success)40;">R:R 1:3.5</span>
+                </div>
+            </div>
+            <script>
+            document.addEventListener("DOMContentLoaded", function() {
+                const el = document.getElementById("tv_chart_KO");
+                if (el && typeof LightweightCharts !== 'undefined') {
+                    const chart = LightweightCharts.createChart(el, {
+                        layout: { backgroundColor: '#0f172a', textColor: '#94a3b8' },
+                        grid: { vertLines: { color: 'rgba(255, 255, 255, 0.03)' }, horzLines: { color: 'rgba(255, 255, 255, 0.03)' } },
+                        timeScale: { visible: false },
+                        rightPriceScale: { borderVisible: false }
+                    });
+                    const line = chart.addLineSeries({ color: '#10b981', lineWidth: 2 });
+                    line.createPriceLine({ price: 91.01, color: '#3b82f6', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Solid, title: 'ENTRY' });
+                    line.createPriceLine({ price: 99.13, color: '#10b981', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Dashed, title: 'TARGET (TP)' });
+                    line.createPriceLine({ price: 88.69, color: '#ef4444', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Dashed, title: 'STOP (SL)' });
+                }
+            });
+            </script>
+    
+            <div class="card plan-card" style="border-left: 4px solid var(--success);">
+                <div class="plan-header">
+                    <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+                        <h3 style="margin:0;">WMT</h3>
+                        <span style="background: var(--success); color: white; font-size:0.75rem; font-weight:700; padding:3px 10px; border-radius:20px; letter-spacing:0.05em;">&#9650; LONG</span>
+                        <span style="background:rgba(255,255,255,0.08); color:var(--text-secondary); font-size:0.7rem; font-weight:600; padding:2px 8px; border-radius:12px;">Value Oversold</span>
+                    </div>
+                    <span class="plan-price">$116.67</span>
+                </div>
+                <p class="metric-context">Pullback entry at the baseline stop (116.67), original target held. Risk-Reward 1:3.5. Paired with 20261216_WMT.</p>
+                
+                <!-- TradingView Lightweight Chart Container -->
+                <div id="tv_chart_WMT" style="width: 100%; height: 160px; margin: 1rem 0; border-radius: 8px; overflow: hidden; background: #0f172a; border: 1px solid rgba(255,255,255,0.05);"></div>
+
+                <div class="trade-levels">
+                    <div class="entry">
+                        <span class="level-label">Entry</span>
+                        <span class="level-value">$116.67</span>
+                    </div>
+                    <div class="stop">
+                        <span class="level-label">Stop Loss</span>
+                        <span class="level-value">$112.89</span>
+                    </div>
+                    <div class="target">
+                        <span class="level-label">Target</span>
+                        <span class="level-value">$129.90</span>
+                    </div>
+                </div>
+                <div style="margin-top: 1rem; text-align: right;">
+                    <span class="risk-reward" style="background: var(--success)20; color: var(--success); border: 1px solid var(--success)40;">R:R 1:3.5</span>
+                </div>
+            </div>
+            <script>
+            document.addEventListener("DOMContentLoaded", function() {
+                const el = document.getElementById("tv_chart_WMT");
+                if (el && typeof LightweightCharts !== 'undefined') {
+                    const chart = LightweightCharts.createChart(el, {
+                        layout: { backgroundColor: '#0f172a', textColor: '#94a3b8' },
+                        grid: { vertLines: { color: 'rgba(255, 255, 255, 0.03)' }, horzLines: { color: 'rgba(255, 255, 255, 0.03)' } },
+                        timeScale: { visible: false },
+                        rightPriceScale: { borderVisible: false }
+                    });
+                    const line = chart.addLineSeries({ color: '#10b981', lineWidth: 2 });
+                    line.createPriceLine({ price: 116.67, color: '#3b82f6', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Solid, title: 'ENTRY' });
+                    line.createPriceLine({ price: 129.9, color: '#10b981', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Dashed, title: 'TARGET (TP)' });
+                    line.createPriceLine({ price: 112.89, color: '#ef4444', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Dashed, title: 'STOP (SL)' });
+                }
+            });
+            </script>
+    
+            <div class="card plan-card" style="border-left: 4px solid var(--success);">
+                <div class="plan-header">
+                    <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+                        <h3 style="margin:0;">V</h3>
+                        <span style="background: var(--success); color: white; font-size:0.75rem; font-weight:700; padding:3px 10px; border-radius:20px; letter-spacing:0.05em;">&#9650; LONG</span>
+                        <span style="background:rgba(255,255,255,0.08); color:var(--text-secondary); font-size:0.7rem; font-weight:600; padding:2px 8px; border-radius:12px;">Trend Pullback</span>
+                    </div>
+                    <span class="plan-price">$420.67</span>
+                </div>
+                <p class="metric-context">Healthy pullback to 50-SMA support in 200-SMA uptrend. Risk-Reward 1:2.5.</p>
+                
+                <!-- TradingView Lightweight Chart Container -->
+                <div id="tv_chart_V" style="width: 100%; height: 160px; margin: 1rem 0; border-radius: 8px; overflow: hidden; background: #0f172a; border: 1px solid rgba(255,255,255,0.05);"></div>
+
+                <div class="trade-levels">
+                    <div class="entry">
+                        <span class="level-label">Entry</span>
+                        <span class="level-value">$420.67</span>
+                    </div>
+                    <div class="stop">
+                        <span class="level-label">Stop Loss</span>
+                        <span class="level-value">$405.47</span>
+                    </div>
+                    <div class="target">
+                        <span class="level-label">Target</span>
+                        <span class="level-value">$458.66</span>
+                    </div>
+                </div>
+                <div style="margin-top: 1rem; text-align: right;">
+                    <span class="risk-reward" style="background: var(--success)20; color: var(--success); border: 1px solid var(--success)40;">R:R 1:2.5</span>
+                </div>
+            </div>
+            <script>
+            document.addEventListener("DOMContentLoaded", function() {
+                const el = document.getElementById("tv_chart_V");
+                if (el && typeof LightweightCharts !== 'undefined') {
+                    const chart = LightweightCharts.createChart(el, {
+                        layout: { backgroundColor: '#0f172a', textColor: '#94a3b8' },
+                        grid: { vertLines: { color: 'rgba(255, 255, 255, 0.03)' }, horzLines: { color: 'rgba(255, 255, 255, 0.03)' } },
+                        timeScale: { visible: false },
+                        rightPriceScale: { borderVisible: false }
+                    });
+                    const line = chart.addLineSeries({ color: '#10b981', lineWidth: 2 });
+                    line.createPriceLine({ price: 420.67, color: '#3b82f6', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Solid, title: 'ENTRY' });
+                    line.createPriceLine({ price: 458.66, color: '#10b981', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Dashed, title: 'TARGET (TP)' });
+                    line.createPriceLine({ price: 405.47, color: '#ef4444', lineWidth: 2, lineStyle: LightweightCharts.LineStyle.Dashed, title: 'STOP (SL)' });
+                }
+            });
+            </script>
+    
         </div>
     </section>
 
@@ -727,7 +877,7 @@
         <h2>5. Audit & Tracking</h2>
         <div class="card">
             <p>Signals algorithmically generated and tracked in real-time. Target prices are calculated using ATR and technical pivot levels.</p>
-            <p><small style="color: var(--text-secondary)">Total Signals Today: 10 (8 LONG / 2 SHORT)</small></p>
+            <p><small style="color: var(--text-secondary)">Total Signals Today: 13 (11 LONG / 2 SHORT)</small></p>
         </div>
     </section>
 
