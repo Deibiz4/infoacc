@@ -1,24 +1,24 @@
 {
-    "last_updated": "2026-12-16 17:36:53",
+    "last_updated": "2026-12-17 13:47:43",
     "global": {
-        "total_signals": 264,
-        "closed_trades": 121,
+        "total_signals": 265,
+        "closed_trades": 123,
         "wins": 24,
-        "losses": 97,
-        "win_rate": 19.8,
-        "total_r": -30.46,
-        "profit_factor": 0.69,
+        "losses": 99,
+        "win_rate": 19.5,
+        "total_r": -32.46,
+        "profit_factor": 0.67,
         "gross_profit_r": 66.54,
-        "gross_loss_r": 97.0,
-        "expectancy_r": -0.252,
+        "gross_loss_r": 99.0,
+        "expectancy_r": -0.264,
         "invalid_signals": 0
     },
     "by_market": {
         "Stocks": {
-            "total": 155,
+            "total": 156,
             "wins": 15,
             "losses": 66,
-            "pending": 8,
+            "pending": 9,
             "active": 11,
             "expired": 55,
             "win_rate": 18.5,
@@ -37,17 +37,17 @@
         "Forex": {
             "total": 62,
             "wins": 7,
-            "losses": 26,
+            "losses": 28,
             "pending": 3,
-            "active": 6,
+            "active": 4,
             "expired": 20,
-            "win_rate": 21.2,
-            "total_r": -7.5
+            "win_rate": 20.0,
+            "total_r": -9.5
         }
     },
     "by_mode": {
         "baseline": {
-            "signals": 143,
+            "signals": 144,
             "closed": 82,
             "wins": 18,
             "losses": 64,
@@ -56,17 +56,17 @@
             "expectancy_r": -0.228,
             "profit_factor": 0.71,
             "expired": 43,
-            "fill_rate": 62.9
+            "fill_rate": 62.5
         },
         "stop_hold": {
             "signals": 121,
-            "closed": 39,
+            "closed": 41,
             "wins": 6,
-            "losses": 33,
-            "win_rate": 15.4,
-            "total_r": -11.73,
-            "expectancy_r": -0.301,
-            "profit_factor": 0.64,
+            "losses": 35,
+            "win_rate": 14.6,
+            "total_r": -13.73,
+            "expectancy_r": -0.335,
+            "profit_factor": 0.61,
             "expired": 63,
             "fill_rate": 40.5
         }
@@ -797,9 +797,36 @@
             "ticker": "QCOM",
             "market": "Stocks",
             "cumulative_r": -30.46
+        },
+        {
+            "date": "2026-12-09",
+            "ticker": "GBPJPY",
+            "market": "Forex",
+            "cumulative_r": -31.46
+        },
+        {
+            "date": "2026-12-10",
+            "ticker": "EURGBP",
+            "market": "Forex",
+            "cumulative_r": -32.46
         }
     ],
     "recent_signals": [
+        {
+            "id": "20261217_PEP",
+            "date": "2026-12-17",
+            "ticker": "PEP",
+            "entry_price": 136.1,
+            "status": "PENDING",
+            "notes": "SMA 50 High-Volume Breakdown below 200 SMA. Volume +22% vs avg. Risk-Reward 1:2.66.",
+            "type": "SHORT",
+            "context": "BREAKDOWN_SHORT",
+            "stop_loss": 140.09,
+            "target_price": 125.48,
+            "mode": "baseline",
+            "market": "Stocks",
+            "rr_ratio": 2.66
+        },
         {
             "id": "20261216_COST",
             "date": "2026-12-16",
@@ -985,7 +1012,7 @@
             "date": "2026-12-10",
             "ticker": "EURGBP",
             "entry_price": 0.83735,
-            "status": "ACTIVE",
+            "status": "HIT_STOP",
             "notes": "Pullback entry at the baseline stop (0.83735), original target held. Paired with 20261210_EURGBP.",
             "type": "SHORT",
             "context": "BREAKDOWN_SHORT",
@@ -1060,7 +1087,7 @@
             "date": "2026-12-09",
             "ticker": "GBPJPY",
             "entry_price": 208.2986,
-            "status": "ACTIVE",
+            "status": "HIT_STOP",
             "notes": "Pullback entry at the baseline stop (208.29860), original target held. Paired with 20261209_GBPJPY.",
             "type": "LONG",
             "context": "TREND_CONTINUATION",
@@ -1234,21 +1261,6 @@
             "mode": "baseline",
             "market": "Crypto",
             "rr_ratio": null
-        },
-        {
-            "id": "20261123_PFE",
-            "date": "2026-11-23",
-            "ticker": "PFE",
-            "entry_price": 27.5,
-            "status": "HIT_STOP",
-            "notes": "Bullish trend value rebound above 200-SMA. RSI Oversold (26.5) turning up. Risk-Reward 1:2.5 (ATR: $0.68).",
-            "type": "LONG",
-            "context": "VALUE_OVERSOLD",
-            "stop_loss": 26.48,
-            "target_price": 30.07,
-            "mode": "baseline",
-            "market": "Stocks",
-            "rr_ratio": 2.52
         }
     ]
 }
