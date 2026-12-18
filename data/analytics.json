@@ -1,36 +1,36 @@
 {
-    "last_updated": "2026-12-17 13:47:43",
+    "last_updated": "2026-12-18 13:24:06",
     "global": {
-        "total_signals": 265,
-        "closed_trades": 123,
-        "wins": 24,
-        "losses": 99,
-        "win_rate": 19.5,
-        "total_r": -32.46,
-        "profit_factor": 0.67,
-        "gross_profit_r": 66.54,
-        "gross_loss_r": 99.0,
-        "expectancy_r": -0.264,
+        "total_signals": 267,
+        "closed_trades": 125,
+        "wins": 25,
+        "losses": 100,
+        "win_rate": 20.0,
+        "total_r": -29.96,
+        "profit_factor": 0.7,
+        "gross_profit_r": 70.04,
+        "gross_loss_r": 100.0,
+        "expectancy_r": -0.24,
         "invalid_signals": 0
     },
     "by_market": {
         "Stocks": {
-            "total": 156,
-            "wins": 15,
-            "losses": 66,
+            "total": 158,
+            "wins": 16,
+            "losses": 67,
             "pending": 9,
             "active": 11,
             "expired": 55,
-            "win_rate": 18.5,
-            "total_r": -24.16
+            "win_rate": 19.3,
+            "total_r": -21.66
         },
         "Crypto": {
             "total": 47,
             "wins": 2,
             "losses": 5,
-            "pending": 8,
+            "pending": 7,
             "active": 1,
-            "expired": 31,
+            "expired": 32,
             "win_rate": 28.6,
             "total_r": 1.2
         },
@@ -56,19 +56,19 @@
             "expectancy_r": -0.228,
             "profit_factor": 0.71,
             "expired": 43,
-            "fill_rate": 62.5
+            "fill_rate": 63.9
         },
         "stop_hold": {
-            "signals": 121,
-            "closed": 41,
-            "wins": 6,
-            "losses": 35,
-            "win_rate": 14.6,
-            "total_r": -13.73,
-            "expectancy_r": -0.335,
-            "profit_factor": 0.61,
-            "expired": 63,
-            "fill_rate": 40.5
+            "signals": 123,
+            "closed": 43,
+            "wins": 7,
+            "losses": 36,
+            "win_rate": 16.3,
+            "total_r": -11.23,
+            "expectancy_r": -0.261,
+            "profit_factor": 0.69,
+            "expired": 64,
+            "fill_rate": 39.8
         }
     },
     "equity_curve": [
@@ -763,55 +763,97 @@
             "cumulative_r": -24.46
         },
         {
+            "date": "2026-11-19",
+            "ticker": "PLTR",
+            "market": "Stocks",
+            "cumulative_r": -20.96
+        },
+        {
             "date": "2026-11-20",
             "ticker": "XOM",
             "market": "Stocks",
-            "cumulative_r": -25.46
+            "cumulative_r": -21.96
         },
         {
             "date": "2026-11-20",
             "ticker": "CVX",
             "market": "Stocks",
-            "cumulative_r": -26.46
+            "cumulative_r": -22.96
         },
         {
             "date": "2026-11-23",
             "ticker": "PFE",
             "market": "Stocks",
-            "cumulative_r": -27.46
+            "cumulative_r": -23.96
         },
         {
             "date": "2026-11-25",
             "ticker": "MSFT",
             "market": "Stocks",
-            "cumulative_r": -28.46
+            "cumulative_r": -24.96
         },
         {
             "date": "2026-11-27",
             "ticker": "COP",
             "market": "Stocks",
-            "cumulative_r": -29.46
+            "cumulative_r": -25.96
         },
         {
             "date": "2026-11-30",
             "ticker": "QCOM",
             "market": "Stocks",
-            "cumulative_r": -30.46
+            "cumulative_r": -26.96
+        },
+        {
+            "date": "2026-12-09",
+            "ticker": "JNJ",
+            "market": "Stocks",
+            "cumulative_r": -27.96
         },
         {
             "date": "2026-12-09",
             "ticker": "GBPJPY",
             "market": "Forex",
-            "cumulative_r": -31.46
+            "cumulative_r": -28.96
         },
         {
             "date": "2026-12-10",
             "ticker": "EURGBP",
             "market": "Forex",
-            "cumulative_r": -32.46
+            "cumulative_r": -29.96
         }
     ],
     "recent_signals": [
+        {
+            "id": "20261218_CVX_SH",
+            "date": "2026-12-18",
+            "ticker": "CVX",
+            "entry_price": 190.22,
+            "status": "PENDING",
+            "notes": "Pullback entry at the baseline stop (190.22), original target held. Risk-Reward 1:3.5. Paired with 20261218_CVX.",
+            "type": "LONG",
+            "context": "VALUE_OVERSOLD",
+            "stop_loss": 183.7,
+            "target_price": 213.04,
+            "mode": "stop_hold",
+            "market": "Stocks",
+            "rr_ratio": 3.5
+        },
+        {
+            "id": "20261218_COP_SH",
+            "date": "2026-12-18",
+            "ticker": "COP",
+            "entry_price": 122.09,
+            "status": "PENDING",
+            "notes": "Pullback entry at the baseline stop (122.09), original target held. Risk-Reward 1:3.5. Paired with 20261218_COP.",
+            "type": "LONG",
+            "context": "VALUE_OVERSOLD",
+            "stop_loss": 117.11,
+            "target_price": 139.51,
+            "mode": "stop_hold",
+            "market": "Stocks",
+            "rr_ratio": 3.5
+        },
         {
             "id": "20261217_PEP",
             "date": "2026-12-17",
@@ -832,7 +874,7 @@
             "date": "2026-12-16",
             "ticker": "COST",
             "entry_price": 1018.63,
-            "status": "PENDING",
+            "status": "ACTIVE",
             "notes": "Bullish trend value rebound above 200-SMA. RSI Oversold (28.7) turning up. Risk-Reward 1:2.5 (ATR: $19.38).",
             "type": "LONG",
             "context": "VALUE_OVERSOLD",
@@ -877,7 +919,7 @@
             "date": "2026-12-16",
             "ticker": "V",
             "entry_price": 420.67,
-            "status": "PENDING",
+            "status": "ACTIVE",
             "notes": "Healthy pullback to 50-SMA support in 200-SMA uptrend. Risk-Reward 1:2.5.",
             "type": "LONG",
             "context": "TREND_PULLBACK",
@@ -1027,7 +1069,7 @@
             "date": "2026-12-09",
             "ticker": "JNJ",
             "entry_price": 258.3,
-            "status": "ACTIVE",
+            "status": "HIT_STOP",
             "notes": "Pullback entry at the baseline stop (258.30), original target held. Risk-Reward 1:3.5. Paired with 20261209_JNJ.",
             "type": "LONG",
             "context": "TREND_PULLBACK",
@@ -1162,7 +1204,7 @@
             "date": "2026-12-02",
             "ticker": "XRP",
             "entry_price": 1.0148,
-            "status": "PENDING",
+            "status": "EXPIRED",
             "notes": "Pullback entry at the baseline stop (1.015), original target held. Paired with 20261202_XRP-USD.",
             "type": "SHORT",
             "context": "BREAKDOWN_SHORT",
@@ -1231,36 +1273,6 @@
             "mode": "baseline",
             "market": "Stocks",
             "rr_ratio": 2.5
-        },
-        {
-            "id": "20261125_MSFT",
-            "date": "2026-11-25",
-            "ticker": "MSFT",
-            "entry_price": 486.73,
-            "status": "HIT_STOP",
-            "notes": "Bullish trend value rebound above 200-SMA. RSI Oversold (28.1) turning up. Risk-Reward 1:2.5 (ATR: $17.03).",
-            "type": "LONG",
-            "context": "VALUE_OVERSOLD",
-            "stop_loss": 461.17,
-            "target_price": 550.61,
-            "mode": "baseline",
-            "market": "Stocks",
-            "rr_ratio": 2.5
-        },
-        {
-            "id": "20261124_SHIB-USD",
-            "date": "2026-11-24",
-            "ticker": "SHIB",
-            "entry_price": 0.0,
-            "status": "EXPIRED",
-            "notes": "Bearish momentum breakdown below 50-SMA. Risk-Reward 1:2.6.",
-            "type": "SHORT",
-            "context": "BREAKDOWN_SHORT",
-            "stop_loss": 0.0,
-            "target_price": 0.0,
-            "mode": "baseline",
-            "market": "Crypto",
-            "rr_ratio": null
         }
     ]
 }
