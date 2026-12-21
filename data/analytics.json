@@ -1,34 +1,34 @@
 {
-    "last_updated": "2026-12-18 13:24:06",
+    "last_updated": "2026-12-21 16:15:37",
     "global": {
-        "total_signals": 267,
-        "closed_trades": 125,
+        "total_signals": 270,
+        "closed_trades": 126,
         "wins": 25,
-        "losses": 100,
-        "win_rate": 20.0,
-        "total_r": -29.96,
-        "profit_factor": 0.7,
+        "losses": 101,
+        "win_rate": 19.8,
+        "total_r": -30.96,
+        "profit_factor": 0.69,
         "gross_profit_r": 70.04,
-        "gross_loss_r": 100.0,
-        "expectancy_r": -0.24,
+        "gross_loss_r": 101.0,
+        "expectancy_r": -0.246,
         "invalid_signals": 0
     },
     "by_market": {
         "Stocks": {
-            "total": 158,
+            "total": 159,
             "wins": 16,
-            "losses": 67,
-            "pending": 9,
-            "active": 11,
+            "losses": 68,
+            "pending": 8,
+            "active": 12,
             "expired": 55,
-            "win_rate": 19.3,
-            "total_r": -21.66
+            "win_rate": 19.0,
+            "total_r": -22.66
         },
         "Crypto": {
-            "total": 47,
+            "total": 49,
             "wins": 2,
             "losses": 5,
-            "pending": 7,
+            "pending": 9,
             "active": 1,
             "expired": 32,
             "win_rate": 28.6,
@@ -47,19 +47,19 @@
     },
     "by_mode": {
         "baseline": {
-            "signals": 144,
-            "closed": 82,
+            "signals": 145,
+            "closed": 83,
             "wins": 18,
-            "losses": 64,
-            "win_rate": 22.0,
-            "total_r": -18.73,
-            "expectancy_r": -0.228,
-            "profit_factor": 0.71,
+            "losses": 65,
+            "win_rate": 21.7,
+            "total_r": -19.73,
+            "expectancy_r": -0.238,
+            "profit_factor": 0.7,
             "expired": 43,
-            "fill_rate": 63.9
+            "fill_rate": 64.8
         },
         "stop_hold": {
-            "signals": 123,
+            "signals": 125,
             "closed": 43,
             "wins": 7,
             "losses": 36,
@@ -68,7 +68,7 @@
             "expectancy_r": -0.261,
             "profit_factor": 0.69,
             "expired": 64,
-            "fill_rate": 39.8
+            "fill_rate": 39.2
         }
     },
     "equity_curve": [
@@ -805,25 +805,76 @@
             "cumulative_r": -26.96
         },
         {
-            "date": "2026-12-09",
-            "ticker": "JNJ",
+            "date": "2026-12-07",
+            "ticker": "TSLA",
             "market": "Stocks",
             "cumulative_r": -27.96
         },
         {
             "date": "2026-12-09",
+            "ticker": "JNJ",
+            "market": "Stocks",
+            "cumulative_r": -28.96
+        },
+        {
+            "date": "2026-12-09",
             "ticker": "GBPJPY",
             "market": "Forex",
-            "cumulative_r": -28.96
+            "cumulative_r": -29.96
         },
         {
             "date": "2026-12-10",
             "ticker": "EURGBP",
             "market": "Forex",
-            "cumulative_r": -29.96
+            "cumulative_r": -30.96
         }
     ],
     "recent_signals": [
+        {
+            "id": "20261221_JNJ",
+            "date": "2026-12-21",
+            "ticker": "JNJ",
+            "entry_price": 254.61,
+            "status": "PENDING",
+            "notes": "Bullish trend value rebound above 200-SMA. RSI Oversold (31.7) turning up. Risk-Reward 1:2.5 (ATR: $5.51).",
+            "type": "LONG",
+            "context": "VALUE_OVERSOLD",
+            "stop_loss": 246.35,
+            "target_price": 275.26,
+            "mode": "baseline",
+            "market": "Stocks",
+            "rr_ratio": 2.5
+        },
+        {
+            "id": "20261221_XRP-USD_SH",
+            "date": "2026-12-21",
+            "ticker": "XRP",
+            "entry_price": 0.8022,
+            "status": "PENDING",
+            "notes": "Pullback entry at the baseline stop (0.8022), original target held. Paired with 20261221_XRP-USD.",
+            "type": "SHORT",
+            "context": "BREAKDOWN_SHORT",
+            "stop_loss": 0.8543,
+            "target_price": 0.6146,
+            "mode": "stop_hold",
+            "market": "Crypto",
+            "rr_ratio": 3.6
+        },
+        {
+            "id": "20261221_BTC-USD_SH",
+            "date": "2026-12-21",
+            "ticker": "BTC",
+            "entry_price": 48840.8453,
+            "status": "PENDING",
+            "notes": "Pullback entry at the baseline stop (4.884e+04), original target held. Paired with 20261221_BTC-USD.",
+            "type": "SHORT",
+            "context": "BREAKDOWN_SHORT",
+            "stop_loss": 52536.7922,
+            "target_price": 35535.4366,
+            "mode": "stop_hold",
+            "market": "Crypto",
+            "rr_ratio": 3.6
+        },
         {
             "id": "20261218_CVX_SH",
             "date": "2026-12-18",
@@ -889,7 +940,7 @@
             "date": "2026-12-16",
             "ticker": "KO",
             "entry_price": 93.33,
-            "status": "PENDING",
+            "status": "ACTIVE",
             "notes": "Bullish trend value rebound above 200-SMA. RSI Oversold (31.1) turning up. Risk-Reward 1:2.5 (ATR: $1.55).",
             "type": "LONG",
             "context": "VALUE_OVERSOLD",
@@ -904,7 +955,7 @@
             "date": "2026-12-16",
             "ticker": "WMT",
             "entry_price": 120.45,
-            "status": "PENDING",
+            "status": "ACTIVE",
             "notes": "Bullish trend value rebound above 200-SMA. RSI Oversold (15.8) turning up. Risk-Reward 1:2.5 (ATR: $2.52).",
             "type": "LONG",
             "context": "VALUE_OVERSOLD",
@@ -1159,7 +1210,7 @@
             "date": "2026-12-07",
             "ticker": "TSLA",
             "entry_price": 368.59,
-            "status": "ACTIVE",
+            "status": "HIT_STOP",
             "notes": "SMA 50 High-Volume Breakdown below 200 SMA. Volume +79% vs avg. Risk-Reward 1:2.66.",
             "type": "SHORT",
             "context": "BREAKDOWN_SHORT",
@@ -1228,51 +1279,6 @@
             "mode": "stop_hold",
             "market": "Crypto",
             "rr_ratio": 3.6
-        },
-        {
-            "id": "20261130_QCOM_SH",
-            "date": "2026-11-30",
-            "ticker": "QCOM",
-            "entry_price": 162.45,
-            "status": "HIT_STOP",
-            "notes": "Pullback entry at the baseline stop (162.45), original target held. Risk-Reward 1:3.5. Paired with 20261130_QCOM.",
-            "type": "LONG",
-            "context": "TREND_PULLBACK",
-            "stop_loss": 148.87,
-            "target_price": 209.97,
-            "mode": "stop_hold",
-            "market": "Stocks",
-            "rr_ratio": 3.5
-        },
-        {
-            "id": "20261127_COP",
-            "date": "2026-11-27",
-            "ticker": "COP",
-            "entry_price": 137.42,
-            "status": "HIT_STOP",
-            "notes": "Healthy pullback to 50-SMA support in 200-SMA uptrend. Risk-Reward 1:2.5.",
-            "type": "LONG",
-            "context": "TREND_PULLBACK",
-            "stop_loss": 132.28,
-            "target_price": 150.28,
-            "mode": "baseline",
-            "market": "Stocks",
-            "rr_ratio": 2.5
-        },
-        {
-            "id": "20261126_ABNB",
-            "date": "2026-11-26",
-            "ticker": "ABNB",
-            "entry_price": 172.15,
-            "status": "EXPIRED",
-            "notes": "Healthy pullback to 50-SMA support in 200-SMA uptrend. Risk-Reward 1:2.5.",
-            "type": "LONG",
-            "context": "TREND_PULLBACK",
-            "stop_loss": 160.54,
-            "target_price": 201.18,
-            "mode": "baseline",
-            "market": "Stocks",
-            "rr_ratio": 2.5
         }
     ]
 }
