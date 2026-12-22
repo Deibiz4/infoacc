@@ -1,7 +1,7 @@
 {
-    "last_updated": "2026-12-21 16:15:37",
+    "last_updated": "2026-12-22 14:38:57",
     "global": {
-        "total_signals": 270,
+        "total_signals": 271,
         "closed_trades": 126,
         "wins": 25,
         "losses": 101,
@@ -35,10 +35,10 @@
             "total_r": 1.2
         },
         "Forex": {
-            "total": 62,
+            "total": 63,
             "wins": 7,
             "losses": 28,
-            "pending": 3,
+            "pending": 4,
             "active": 4,
             "expired": 20,
             "win_rate": 20.0,
@@ -59,7 +59,7 @@
             "fill_rate": 64.8
         },
         "stop_hold": {
-            "signals": 125,
+            "signals": 126,
             "closed": 43,
             "wins": 7,
             "losses": 36,
@@ -68,7 +68,7 @@
             "expectancy_r": -0.261,
             "profit_factor": 0.69,
             "expired": 64,
-            "fill_rate": 39.2
+            "fill_rate": 38.9
         }
     },
     "equity_curve": [
@@ -831,6 +831,21 @@
     ],
     "recent_signals": [
         {
+            "id": "20261222_EURGBP_SH",
+            "date": "2026-12-22",
+            "ticker": "EURGBP",
+            "entry_price": 0.83229,
+            "status": "PENDING",
+            "notes": "Pullback entry at the baseline stop (0.83229), original target held. Paired with 20261222_EURGBP.",
+            "type": "LONG",
+            "context": "TREND_CONTINUATION",
+            "stop_loss": 0.82776,
+            "target_price": 0.84815,
+            "mode": "stop_hold",
+            "market": "Forex",
+            "rr_ratio": 3.5
+        },
+        {
             "id": "20261221_JNJ",
             "date": "2026-12-21",
             "ticker": "JNJ",
@@ -1261,21 +1276,6 @@
             "context": "BREAKDOWN_SHORT",
             "stop_loss": 1.0891,
             "target_price": 0.7473,
-            "mode": "stop_hold",
-            "market": "Crypto",
-            "rr_ratio": 3.6
-        },
-        {
-            "id": "20261202_LINK-USD_SH",
-            "date": "2026-12-02",
-            "ticker": "LINK",
-            "entry_price": 9.6302,
-            "status": "EXPIRED",
-            "notes": "Pullback entry at the baseline stop (9.63), original target held. Paired with 20261202_LINK-USD.",
-            "type": "SHORT",
-            "context": "BREAKDOWN_SHORT",
-            "stop_loss": 10.3944,
-            "target_price": 6.879,
             "mode": "stop_hold",
             "market": "Crypto",
             "rr_ratio": 3.6
