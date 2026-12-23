@@ -625,7 +625,7 @@
         "date": "2026-12-21",
         "ticker": "BTC",
         "entry_price": 48840.8453,
-        "status": "PENDING",
+        "status": "ACTIVE",
         "notes": "Pullback entry at the baseline stop (4.884e+04), original target held. Paired with 20261221_BTC-USD.",
         "type": "SHORT",
         "context": "BREAKDOWN_SHORT",

@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-22 14:38:57",
+    "last_updated": "2026-12-23 14:22:37",
     "global": {
         "total_signals": 271,
         "closed_trades": 126,
@@ -18,8 +18,8 @@
             "total": 159,
             "wins": 16,
             "losses": 68,
-            "pending": 8,
-            "active": 12,
+            "pending": 7,
+            "active": 13,
             "expired": 55,
             "win_rate": 19.0,
             "total_r": -22.66
@@ -28,8 +28,8 @@
             "total": 49,
             "wins": 2,
             "losses": 5,
-            "pending": 9,
-            "active": 1,
+            "pending": 8,
+            "active": 2,
             "expired": 32,
             "win_rate": 28.6,
             "total_r": 1.2
@@ -56,7 +56,7 @@
             "expectancy_r": -0.238,
             "profit_factor": 0.7,
             "expired": 43,
-            "fill_rate": 64.8
+            "fill_rate": 65.5
         },
         "stop_hold": {
             "signals": 126,
@@ -68,7 +68,7 @@
             "expectancy_r": -0.261,
             "profit_factor": 0.69,
             "expired": 64,
-            "fill_rate": 38.9
+            "fill_rate": 39.7
         }
     },
     "equity_curve": [
@@ -850,7 +850,7 @@
             "date": "2026-12-21",
             "ticker": "JNJ",
             "entry_price": 254.61,
-            "status": "PENDING",
+            "status": "ACTIVE",
             "notes": "Bullish trend value rebound above 200-SMA. RSI Oversold (31.7) turning up. Risk-Reward 1:2.5 (ATR: $5.51).",
             "type": "LONG",
             "context": "VALUE_OVERSOLD",
@@ -880,7 +880,7 @@
             "date": "2026-12-21",
             "ticker": "BTC",
             "entry_price": 48840.8453,
-            "status": "PENDING",
+            "status": "ACTIVE",
             "notes": "Pullback entry at the baseline stop (4.884e+04), original target held. Paired with 20261221_BTC-USD.",
             "type": "SHORT",
             "context": "BREAKDOWN_SHORT",

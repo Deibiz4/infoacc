@@ -2043,7 +2043,7 @@
         "date": "2026-12-21",
         "ticker": "JNJ",
         "entry_price": 254.61,
-        "status": "PENDING",
+        "status": "ACTIVE",
         "notes": "Bullish trend value rebound above 200-SMA. RSI Oversold (31.7) turning up. Risk-Reward 1:2.5 (ATR: $5.51).",
         "type": "LONG",
         "context": "VALUE_OVERSOLD",
