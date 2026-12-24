@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-23 14:22:37",
+    "last_updated": "2026-12-24 14:23:56",
     "global": {
         "total_signals": 271,
         "closed_trades": 126,
@@ -38,9 +38,9 @@
             "total": 63,
             "wins": 7,
             "losses": 28,
-            "pending": 4,
+            "pending": 3,
             "active": 4,
-            "expired": 20,
+            "expired": 21,
             "win_rate": 20.0,
             "total_r": -9.5
         }
@@ -55,7 +55,7 @@
             "total_r": -19.73,
             "expectancy_r": -0.238,
             "profit_factor": 0.7,
-            "expired": 43,
+            "expired": 44,
             "fill_rate": 65.5
         },
         "stop_hold": {
@@ -1180,7 +1180,7 @@
             "date": "2026-12-09",
             "ticker": "GBPJPY",
             "entry_price": 210.248,
-            "status": "PENDING",
+            "status": "EXPIRED",
             "notes": "Forex trend continuation above 50-SMA. Risk-Reward 1:2.5.",
             "type": "LONG",
             "context": "TREND_CONTINUATION",
