@@ -632,5 +632,18 @@
         "stop_loss": 52536.7922,
         "target_price": 35535.4366,
         "mode": "stop_hold"
+    },
+    {
+        "id": "20261229_NEAR-USD",
+        "date": "2026-12-29",
+        "ticker": "NEAR",
+        "entry_price": 2.21,
+        "status": "PENDING",
+        "notes": "Bearish momentum breakdown below 50-SMA. Risk-Reward 1:2.6.",
+        "type": "SHORT",
+        "context": "BREAKDOWN_SHORT",
+        "stop_loss": 2.4341,
+        "target_price": 1.6273,
+        "mode": "baseline"
     }
 ]
