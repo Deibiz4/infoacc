@@ -674,7 +674,7 @@
         "date": "2026-11-06",
         "ticker": "EURJPY",
         "entry_price": 176.508,
-        "status": "ACTIVE",
+        "status": "HIT_TARGET",
         "notes": "Forex breakdown below 50-SMA. Risk-Reward 1:2.5.",
         "type": "SHORT",
         "context": "BREAKDOWN_SHORT",
