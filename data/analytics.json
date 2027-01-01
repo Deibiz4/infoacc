@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-31 14:54:56",
+    "last_updated": "2027-01-01 15:24:56",
     "global": {
         "total_signals": 277,
         "closed_trades": 128,
@@ -38,8 +38,8 @@
             "total": 66,
             "wins": 8,
             "losses": 28,
-            "pending": 2,
-            "active": 5,
+            "pending": 1,
+            "active": 6,
             "expired": 23,
             "win_rate": 22.2,
             "total_r": -7.0
@@ -68,7 +68,7 @@
             "expectancy_r": -0.278,
             "profit_factor": 0.67,
             "expired": 66,
-            "fill_rate": 38.8
+            "fill_rate": 39.5
         }
     },
     "equity_curve": [
@@ -937,7 +937,7 @@
             "date": "2026-12-22",
             "ticker": "EURGBP",
             "entry_price": 0.83229,
-            "status": "PENDING",
+            "status": "ACTIVE",
             "notes": "Pullback entry at the baseline stop (0.83229), original target held. Paired with 20261222_EURGBP.",
             "type": "LONG",
             "context": "TREND_CONTINUATION",
